@@ -1,0 +1,62 @@
+[
+  {
+    "word": "happy",
+    "synonyms": ["joyful", "cheerful", "delighted", "pleased", "content", "elated", "jubilant"],
+    "antonyms": ["sad", "unhappy", "miserable", "depressed", "gloomy"],
+    "categories": ["emotions", "positive", "adjectives"]
+  },
+  {
+    "word": "sad",
+    "synonyms": ["unhappy", "sorrowful", "dejected", "melancholy", "gloomy", "downcast", "blue"],
+    "antonyms": ["happy", "joyful", "cheerful", "delighted"],
+    "categories": ["emotions", "negative", "adjectives"]
+  },
+  {
+    "word": "angry",
+    "synonyms": ["mad", "furious", "irate", "enraged", "livid", "incensed", "wrathful"],
+    "antonyms": ["calm", "peaceful", "serene", "composed"],
+    "categories": ["emotions", "negative", "adjectives"]
+  },
+  {
+    "word": "calm",
+    "synonyms": ["peaceful", "serene", "tranquil", "composed", "placid", "relaxed"],
+    "antonyms": ["angry", "agitated", "disturbed", "anxious"],
+    "categories": ["emotions", "positive", "adjectives"]
+  },
+  {
+    "word": "excited",
+    "synonyms": ["enthusiastic", "eager", "thrilled", "animated", "exhilarated"],
+    "antonyms": ["bored", "indifferent", "apathetic"],
+    "categories": ["emotions", "positive", "adjectives"]
+  },
+  {
+    "word": "bored",
+    "synonyms": ["uninterested", "weary", "tired", "listless"],
+    "antonyms": ["excited", "interested", "engaged", "fascinated"],
+    "categories": ["emotions", "negative", "adjectives"]
+  },
+  {
+    "word": "anxious",
+    "synonyms": ["worried", "nervous", "uneasy", "apprehensive", "concerned"],
+    "antonyms": ["calm", "relaxed", "confident", "assured"],
+    "categories": ["emotions", "negative", "adjectives"]
+  },
+  {
+    "word": "confident",
+    "synonyms": ["assured", "self-assured", "certain", "positive", "bold"],
+    "antonyms": ["anxious", "insecure", "uncertain", "timid"],
+    "categories": ["emotions", "positive", "adjectives"]
+  },
+  {
+    "word": "grateful",
+    "synonyms": ["thankful", "appreciative", "obliged", "indebted"],
+    "antonyms": ["ungrateful", "unappreciative"],
+    "categories": ["emotions", "positive", "adjectives"]
+  },
+  {
+    "word": "lonely",
+    "synonyms": ["isolated", "alone", "solitary", "friendless", "desolate"],
+    "antonyms": ["accompanied", "surrounded", "connected"],
+    "categories": ["emotions", "negative", "adjectives"]
+  }
+]

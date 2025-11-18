@@ -1,0 +1,62 @@
+[
+  {
+    "word": "function",
+    "synonyms": ["method", "procedure", "subroutine", "routine"],
+    "antonyms": [],
+    "categories": ["programming", "fundamentals"]
+  },
+  {
+    "word": "variable",
+    "synonyms": ["identifier", "name", "symbol"],
+    "antonyms": ["constant"],
+    "categories": ["programming", "fundamentals"]
+  },
+  {
+    "word": "constant",
+    "synonyms": ["immutable", "fixed", "static"],
+    "antonyms": ["variable", "mutable"],
+    "categories": ["programming", "fundamentals"]
+  },
+  {
+    "word": "bug",
+    "synonyms": ["defect", "error", "issue", "glitch", "fault"],
+    "antonyms": ["feature"],
+    "categories": ["programming", "debugging"]
+  },
+  {
+    "word": "optimize",
+    "synonyms": ["improve", "enhance", "refine", "streamline"],
+    "antonyms": ["degrade", "worsen"],
+    "categories": ["programming", "performance"]
+  },
+  {
+    "word": "refactor",
+    "synonyms": ["restructure", "reorganize", "rewrite"],
+    "antonyms": [],
+    "categories": ["programming", "maintenance"]
+  },
+  {
+    "word": "compile",
+    "synonyms": ["build", "assemble", "translate"],
+    "antonyms": ["interpret"],
+    "categories": ["programming", "compilation"]
+  },
+  {
+    "word": "interpret",
+    "synonyms": ["execute", "run"],
+    "antonyms": ["compile"],
+    "categories": ["programming", "execution"]
+  },
+  {
+    "word": "deploy",
+    "synonyms": ["release", "publish", "ship", "launch"],
+    "antonyms": ["rollback", "withdraw"],
+    "categories": ["programming", "deployment"]
+  },
+  {
+    "word": "debug",
+    "synonyms": ["troubleshoot", "diagnose", "fix"],
+    "antonyms": [],
+    "categories": ["programming", "debugging"]
+  }
+]
